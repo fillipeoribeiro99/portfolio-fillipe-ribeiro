@@ -3,12 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#080b12" />
-  <meta name="description" content="Fillipe Ribeiro | Soluções digitais sob medida: desenvolvimento de sites comerciais, sustentação de sistemas, suporte técnico, planilhas e dashboards em Power BI." />
-  <title>Fillipe Ribeiro | Soluções Digitais, Sistemas &amp; Dados</title>
+  <meta name="theme-color" content="#060911" />
+  <meta name="description" content="Fillipe Ribeiro | Engenharia Web, Sustentação de Sistemas, Suporte Técnico e Inteligência de Dados (Power BI & SQL) sob medida para negócios." />
+  <title>Fillipe Ribeiro | Engenharia Web, Sistemas &amp; Dados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Fillipe Ribeiro | Soluções Digitais, Sistemas &amp; Dados" />
+  <meta property="og:title" content="Fillipe Ribeiro | Engenharia Web, Sistemas &amp; Dados" />
   <meta property="og:description" content="Desenvolvimento Web, Sustentação de Sistemas, Suporte Técnico e Inteligência de Dados para impulsionar negócios." />
   <meta property="og:image" content="img/perfil.jpg" />
   <meta name="robots" content="index, follow" />
@@ -18,12 +21,16 @@
 <body>
   <a class="skip-link" href="#inicio">Ir para o conteúdo</a>
 
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <div class="ambient-glow glow-top" aria-hidden="true"></div>
+
   <header class="header">
     <nav class="wrap nav" aria-label="Navegação principal">
       <a class="brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">FR</span>
         <span class="brand-identity">
           <span class="brand-name">Fillipe <b>Ribeiro</b></span>
-          <span class="brand-subtitle">TECNOLOGIA &amp; SOLUÇÕES</span>
+          <span class="brand-subtitle">ENGENHARIA WEB &amp; SISTEMAS</span>
         </span>
       </a>
       <button class="menu-toggle" aria-expanded="false" aria-label="Abrir menu">☰</button>
@@ -31,53 +38,72 @@
         <a href="#sobre">Sobre</a>
         <a href="#servicos">Soluções</a>
         <a href="#projetos">Projetos</a>
-        <a href="#processo">Como trabalho</a>
+        <a href="#processo">Método</a>
         <a href="#tecnologias">Stack</a>
-        <a class="nav-cta" href="#contato">Orçamento ↗</a>
+        <a href="#faq">Dúvidas</a>
+        <a class="nav-cta" href="#contato">Iniciar projeto ↗</a>
       </div>
     </nav>
   </header>
 
   <main>
-    <!-- HERO COMERCIAL -->
+    <!-- HERO STUDIO -->
     <section class="hero wrap" id="inicio">
       <div class="hero-copy">
         <div class="availability-pill">
           <span class="pulse-dot" aria-hidden="true"></span>
-          Disponível para projetos sob medida e consultoria técnica
+          <span>DISPONÍVEL PARA PROJETOS &amp; CONSULTORIA</span>
         </div>
-        <h1>Soluções digitais que <em>estruturam</em> e escalam o seu negócio.</h1>
+
+        <h1>Soluções digitais que <em>estruturam</em> e escalam sua operação.</h1>
+
         <p>
-          Sou <strong>Fillipe Ribeiro</strong>, bacharel em Sistemas de Informação. Ajudo empresas e empreendedores a conquistar presença digital profissional, manter sistemas operando com estabilidade e transformar dados em decisões seguras.
+          Sou <strong>Fillipe Ribeiro</strong>, bacharel em Sistemas de Informação. Projeto sites comerciais de alta conversão, sustento sistemas críticos com diagnóstico SQL e transformo planilhas dispersas em inteligência de dados.
         </p>
+
         <div class="actions">
           <a class="btn primary" href="https://wa.me/5511959664332?text=Ol%C3%A1%2C%20Fillipe!%20Gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer">
             Solicitar orçamento <span>↗</span>
           </a>
-          <a class="btn outline" href="#projetos">Ver portfólio</a>
+          <a class="btn outline" href="#projetos">Explorar cases</a>
         </div>
 
         <div class="hero-metrics" aria-label="Destaques de atuação">
           <div class="metric-item">
-            <strong>4 Frentes</strong>
+            <span class="metric-tag">01 / ESCOPO</span>
+            <strong>4 Frentes Técnicas</strong>
             <span>Web, Sustentação, Suporte &amp; BI</span>
           </div>
           <div class="metric-item">
+            <span class="metric-tag">02 / ENTREGA</span>
             <strong>100% Sob Medida</strong>
-            <span>Foco em performance e resultado</span>
+            <span>Arquitetura limpa e alta performance</span>
           </div>
           <div class="metric-item">
+            <span class="metric-tag">03 / SUPORTE</span>
             <strong>Atendimento Direto</strong>
-            <span>Do diagnóstico à entrega final</span>
+            <span>Do diagnóstico à operação assistida</span>
           </div>
         </div>
       </div>
 
       <div class="hero-visual">
-        <div class="portrait">
-          <img src="img/perfil.jpg" alt="Foto de Fillipe Ribeiro" />
+        <div class="portrait-frame">
+          <div class="frame-topbar" aria-hidden="true">
+            <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+            <span class="frame-code">filliperibeiro.com.br</span>
+          </div>
+          <div class="portrait">
+            <img src="img/perfil.jpg" alt="Foto de Fillipe Ribeiro" />
+          </div>
+          <div class="float-label">
+            <span>WEB</span>
+            <i>/</i>
+            <span>SQL &amp; N2</span>
+            <i>/</i>
+            <span>POWER BI</span>
+          </div>
         </div>
-        <div class="float-label">WEB <span>•</span> SUSTENTAÇÃO &amp; SQL <span>•</span> DADOS &amp; BI</div>
       </div>
     </section>
 
@@ -85,93 +111,105 @@
     <section class="section section-alt" data-reveal id="sobre">
       <div class="wrap about-grid">
         <div>
-          <span class="kicker">01 / POSICIONAMENTO</span>
-          <h2>Tecnologia aplicada para resolver gargalos <em>reais.</em></h2>
+          <span class="kicker">01 // POSICIONAMENTO</span>
+          <h2>Engenharia prática para eliminar gargalos <em>reais.</em></h2>
           <div class="about-highlights">
-            <div class="highlight-box">
-              <strong>Formação Sólida</strong>
-              <span>Bacharel em Sistemas de Informação com visão completa de ponta a ponta.</span>
+            <div class="highlight-box spotlight-card">
+              <span class="box-code">GRADUAÇÃO</span>
+              <strong>Sistemas de Informação</strong>
+              <span>Visão integrada de software, banco de dados, redes e regras de negócio.</span>
             </div>
-            <div class="highlight-box">
-              <strong>Perfil Híbrido</strong>
-              <span>Experiência prática unindo desenvolvimento, suporte N1/N2 e análise de dados.</span>
+            <div class="highlight-box spotlight-card">
+              <span class="box-code">EXPERIÊNCIA</span>
+              <strong>Perfil Híbrido N1/N2</strong>
+              <span>Atuação unindo desenvolvimento front-end, sustentação SQL e análise de dados.</span>
             </div>
           </div>
         </div>
-        <div>
+        <div class="about-text">
           <p>
-            Muitos negócios perdem vendas ou produtividade por falta de uma presença digital clara, processos manuais desorganizados ou falhas recorrentes em seus sistemas. Meu trabalho é eliminar esses atritos com soluções práticas e bem estruturadas.
+            Negócios perdem receita e tempo todos os dias por falta de posicionamento digital claro, controles manuais frágeis ou incidentes recorrentes em sistemas. Meu foco é resolver a causa raiz com entregas objetivas.
           </p>
           <p>
-            Atuo desde a criação de <strong>sites comerciais de alta conversão</strong> até a <strong>sustentação de sistemas (diagnóstico SQL, análise de logs e suporte técnico)</strong> e a construção de <strong>dashboards e planilhas inteligentes</strong>.
+            Atuo desde a criação de <strong>sites comerciais e landing pages</strong> até a <strong>sustentação de sistemas (diagnóstico SQL, logs de API e suporte técnico)</strong> e estruturação de <strong>dashboards executivos no Power BI</strong>.
           </p>
           <p>
-            Cada entrega é pensada para ser fácil de usar, rápida e alinhada aos objetivos comerciais do cliente — sem complicação técnica desnecessária.
+            Você trata diretamente com quem projeta e executa — sem ruído de comunicação, com prazos claros e documentação organizada.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- SOLUÇÕES & SERVIÇOS (4 PILARES) -->
+    <!-- SOLUÇÕES & SERVIÇOS (BENTO GRID ASSIMÉTRICO + ÍCONES SVG) -->
     <section class="section wrap" data-reveal id="servicos">
       <div class="section-head">
         <div>
-          <span class="kicker">02 / SOLUÇÕES COMERCIAIS</span>
+          <span class="kicker">02 // SOLUÇÕES COMERCIAIS</span>
           <h2>Como posso impulsionar <em>sua operação</em></h2>
         </div>
-        <p>Serviços estruturados para atender desde pequenos negócios até demandas técnicas especializadas.</p>
+        <p>Frentes de atuação estruturadas para empresas, comércios locais e operações técnicas.</p>
       </div>
 
-      <div class="services services-4">
-        <article class="service">
+      <div class="services bento-services">
+        <article class="service bento-featured spotlight-card">
           <div class="service-top">
-            <div class="service-icon">⌘</div>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="9" x2="9" y2="20"/></svg>
+            </div>
+            <span class="service-badge">MAIS PROCURADO</span>
             <span class="service-no">01</span>
           </div>
-          <h3>Sites &amp; Landing Pages</h3>
-          <p>Criação de sites institucionais, catálogos digitais e páginas de vendas responsivas, rápidas e otimizadas para gerar contatos.</p>
-          <div class="pills"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          <h3>Sites Comerciais &amp; Landing Pages</h3>
+          <p>Desenvolvimento de sites institucionais, catálogos digitais e páginas de alta conversão com design exclusivo, carregamento ultrarrápido e foco em geração de contatos no WhatsApp.</p>
+          <div class="pills"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>SEO Técnico</span></div>
           <a class="service-cta" href="https://wa.me/5511959664332?text=Ol%C3%A1%2C%20Fillipe!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20cria%C3%A7%C3%A3o%20de%20um%20site." target="_blank" rel="noopener noreferrer">
-            Cotar projeto web ↗
+            Cotar projeto web <span>↗</span>
           </a>
         </article>
 
-        <article class="service">
+        <article class="service bento-featured spotlight-card">
           <div class="service-top">
-            <div class="service-icon">⚙</div>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <span class="service-badge">ESPECIALIDADE N2</span>
             <span class="service-no">02</span>
           </div>
-          <h3>Sustentação &amp; Banco de Dados</h3>
-          <p>Investigação de incidentes em sistemas, consultas SQL para diagnóstico de inconsistências, análise de integrações e documentação técnica.</p>
-          <div class="pills"><span>SQL / MySQL</span><span>APIs REST</span><span>ITIL / RCA</span></div>
+          <h3>Sustentação de Sistemas &amp; SQL</h3>
+          <p>Investigação de incidentes em produção, queries SQL para diagnóstico e saneamento seguro de dados, análise de logs de integração (APIs) e documentação de causa raiz (RCA).</p>
+          <div class="pills"><span>SQL / MySQL</span><span>APIs REST</span><span>ITIL / RCA</span><span>Logs</span></div>
           <a class="service-cta" href="https://wa.me/5511959664332?text=Ol%C3%A1%2C%20Fillipe!%20Preciso%20de%20apoio%20com%20sustenta%C3%A7%C3%A3o%20de%20sistemas%20ou%20SQL." target="_blank" rel="noopener noreferrer">
-            Consultar disponibilidade ↗
+            Consultar disponibilidade <span>↗</span>
           </a>
         </article>
 
-        <article class="service">
+        <article class="service spotlight-card">
           <div class="service-top">
-            <div class="service-icon">▥</div>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
             <span class="service-no">03</span>
           </div>
           <h3>Dashboards, Planilhas &amp; BI</h3>
-          <p>Estruturação de planilhas automatizadas, tratamento de dados e painéis visuais no Power BI para acompanhar vendas, custos e metas.</p>
+          <p>Estruturação de planilhas automatizadas, modelagem de dados e painéis interativos no Power BI para acompanhar vendas, margens e indicadores em tempo real.</p>
           <div class="pills"><span>Power BI</span><span>Excel</span><span>DAX</span></div>
           <a class="service-cta" href="https://wa.me/5511959664332?text=Ol%C3%A1%2C%20Fillipe!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20planilhas%20ou%20dashboard%20em%20Power%20BI." target="_blank" rel="noopener noreferrer">
-            Cotar projeto de dados ↗
+            Cotar projeto de dados <span>↗</span>
           </a>
         </article>
 
-        <article class="service">
+        <article class="service spotlight-card">
           <div class="service-top">
-            <div class="service-icon">▣</div>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
             <span class="service-no">04</span>
           </div>
           <h3>Suporte Técnico &amp; Infraestrutura</h3>
-          <p>Formatação, otimização de desempenho, configuração de redes, instalação de softwares e atendimento técnico ágil para equipamentos.</p>
+          <p>Formatação, otimização de desempenho, configuração de redes locais, backup e atendimento técnico ágil para estações de trabalho e pequenos escritórios.</p>
           <div class="pills"><span>Windows</span><span>Redes</span><span>Suporte N1/N2</span></div>
           <a class="service-cta" href="https://wa.me/5511959664332?text=Ol%C3%A1%2C%20Fillipe!%20Gostaria%20de%20solicitar%20suporte%20t%C3%A9cnico%20ou%20formata%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
-            Solicitar atendimento ↗
+            Solicitar atendimento <span>↗</span>
           </a>
         </article>
       </div>
@@ -182,14 +220,14 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <span class="kicker">03 / PORTFÓLIO</span>
-            <h2>Projetos e casos <em>entregues</em></h2>
+            <span class="kicker">03 // VITRINE DE PROJETOS</span>
+            <h2>Cases e sistemas <em>entregues</em></h2>
           </div>
-          <p>Soluções desenvolvidas para clientes reais, protótipos de sistemas e estudos técnicos.</p>
+          <p>Aplicações comerciais, painéis analíticos e estudos reais de sustentação.</p>
         </div>
 
         <div class="filters" aria-label="Filtrar projetos">
-          <button class="filter active" data-filter="todos" type="button" aria-pressed="true">Todos (5)</button>
+          <button class="filter active" data-filter="todos" type="button" aria-pressed="true">Todos (6)</button>
           <button class="filter" data-filter="web" type="button" aria-pressed="false">Web &amp; Comercial</button>
           <button class="filter" data-filter="sistemas" type="button" aria-pressed="false">Sistemas &amp; Sustentação</button>
           <button class="filter" data-filter="dados" type="button" aria-pressed="false">Dados &amp; BI</button>
@@ -197,7 +235,7 @@
 
         <div class="projects">
           <!-- Projeto 1: Sustentação de Sistemas -->
-          <article class="project" data-category="sistemas">
+          <article class="project spotlight-card" data-category="sistemas">
             <div class="project-art art-sustentacao project-art-cover" aria-label="Capa do projeto Sustentação de Sistemas e Diagnóstico SQL">
               <img src="img/sustentacao-logo.jpeg" alt="Ilustração de banco de dados, logs e diagnóstico SQL" loading="lazy" decoding="async" />
               <span class="art-caption">Estudos de Caso N2</span>
@@ -215,7 +253,7 @@
           </article>
 
           <!-- Projeto 2: Farias Pastéis -->
-          <article class="project" data-category="web">
+          <article class="project spotlight-card" data-category="web">
             <div class="project-art art-pasteis project-art-image" aria-label="Capa do projeto Farias Pastéis">
               <img src="img/farias-logo.png" alt="Identidade visual Farias Pastéis" loading="lazy" decoding="async" />
               <img class="food-photo" src="img/farias-produto.webp" alt="Pastel do cardápio Farias Pastéis" loading="lazy" decoding="async" />
@@ -233,11 +271,28 @@
             </div>
           </article>
 
-          <!-- Projeto 3: Análise de Vendas -->
-          <article class="project" data-category="dados">
-            <div class="project-art art-bi" aria-label="Capa do projeto Análise de Vendas">
-              <span class="chart-bars"><i></i><i></i><i></i><i></i><i></i></span>
-              <span>ANÁLISE<br/>DE VENDAS</span>
+          <!-- Projeto 3: Rafaela Ribeiro Fotografia -->
+          <article class="project spotlight-card" data-category="web">
+            <div class="project-art art-fotografia project-art-cover" aria-label="Capa do projeto Rafaela Ribeiro Fotografia">
+              <img src="img/rafaela-capa.jpeg" alt="Capa editorial de fotografia newborn e gestantes para Rafaela Ribeiro Fotografia" loading="lazy" decoding="async" />
+              <span class="art-caption">Portfólio Fotográfico</span>
+            </div>
+            <div class="project-content">
+              <span class="project-type">CLIENTE REAL • SITE &amp; VITRINE</span>
+              <h3>Rafaela Ribeiro Fotografia</h3>
+              <p>Site e portfólio profissional especializado em fotografia newborn e gestantes, estruturado com galerias de ensaios, navegação fluida no celular e atendimento direto via WhatsApp.</p>
+              <div class="pills"><span>Web Design</span><span>UX / Galeria</span><span>Alboom Pro</span></div>
+              <div class="project-links project-links-single">
+                <a class="project-link live" href="https://rafaelaribeirofotografia.alboompro.com/" target="_blank" rel="noopener noreferrer">Visitar site ao vivo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 4: Análise de Vendas -->
+          <article class="project spotlight-card" data-category="dados">
+            <div class="project-art art-bi project-art-cover" aria-label="Capa do projeto Análise de Vendas">
+              <img src="img/vendas-bi-cover.jpg" alt="Dashboard executivo de análise de vendas e indicadores" loading="lazy" decoding="async" />
+              <span class="art-caption">Dashboard Power BI</span>
             </div>
             <div class="project-content">
               <span class="project-type">BUSINESS INTELLIGENCE • DASHBOARD</span>
@@ -251,8 +306,8 @@
             </div>
           </article>
 
-          <!-- Projeto 4: Eco Tech Entregas -->
-          <article class="project" data-category="web">
+          <!-- Projeto 5: Eco Tech Entregas -->
+          <article class="project spotlight-card" data-category="web">
             <div class="project-art art-eco project-art-image" aria-label="Capa do projeto Eco Tech Entregas">
               <img src="img/eco-logo.png" alt="Identidade visual Eco Tech Entregas" loading="lazy" decoding="async" />
               <span class="art-caption">Aplicação web</span>
@@ -269,8 +324,8 @@
             </div>
           </article>
 
-          <!-- Projeto 5: Banco Digital -->
-          <article class="project" data-category="sistemas">
+          <!-- Projeto 6: Banco Digital -->
+          <article class="project spotlight-card" data-category="sistemas">
             <div class="project-art art-bank project-art-image" aria-label="Capa do projeto Banco Digital">
               <img src="img/banco-logo.png" alt="Identidade visual do projeto Banco Digital" loading="lazy" decoding="async" />
               <span class="art-caption">Protótipo de sistema</span>
@@ -288,7 +343,7 @@
           </article>
         </div>
 
-        <p class="projects-note">Todos os projetos acima contam com código-fonte ou documentação técnica aberta para consulta. Novas entregas comerciais e técnicas são adicionadas continuamente.</p>
+        <p class="projects-note">Todos os projetos acima contam com código-fonte ou documentação técnica aberta para consulta.</p>
       </div>
     </section>
 
@@ -296,27 +351,36 @@
     <section class="section wrap" data-reveal id="processo">
       <div class="section-head">
         <div>
-          <span class="kicker">04 / METODOLOGIA</span>
-          <h2>Como funciona cada <em>entrega</em></h2>
+          <span class="kicker">04 // MÉTODO DE ENTREGA</span>
+          <h2>Previsibilidade em <em>cada etapa</em></h2>
         </div>
-        <p>Processo claro e transparente para garantir previsibilidade do início ao fim.</p>
+        <p>Fluxo enxuto e transparente para tirar seu projeto do papel sem surpresas.</p>
       </div>
 
       <div class="process-grid">
-        <div class="process-step">
-          <span class="step-num">01</span>
+        <div class="process-step spotlight-card">
+          <div class="step-header">
+            <span class="step-num">ETAPA 01</span>
+            <span class="step-line" aria-hidden="true"></span>
+          </div>
           <h3>Diagnóstico &amp; Escopo</h3>
-          <p>Entendimento detalhado da sua necessidade, mapeamento do fluxo atual e definição objetiva do que será entregue.</p>
+          <p>Mapeamento objetivo da necessidade, definição de funcionalidades, prazos e proposta comercial transparente antes de iniciar.</p>
         </div>
-        <div class="process-step">
-          <span class="step-num">02</span>
+        <div class="process-step spotlight-card">
+          <div class="step-header">
+            <span class="step-num">ETAPA 02</span>
+            <span class="step-line" aria-hidden="true"></span>
+          </div>
           <h3>Construção &amp; Validação</h3>
-          <p>Desenvolvimento ágil com acompanhamento por etapas para você validar o visual, os dados e as funcionalidades.</p>
+          <p>Desenvolvimento iterativo com prévias navegáveis para você acompanhar a evolução visual e validar cada detalhe.</p>
         </div>
-        <div class="process-step">
-          <span class="step-num">03</span>
-          <h3>Entrega &amp; Suporte</h3>
-          <p>Publicação em ambiente estável, documentação clara de uso e suporte pós-entrega para garantir tranquilidade na operação.</p>
+        <div class="process-step spotlight-card">
+          <div class="step-header">
+            <span class="step-num">ETAPA 03</span>
+            <span class="step-line" aria-hidden="true"></span>
+          </div>
+          <h3>Publicação &amp; Suporte</h3>
+          <p>Implantação em ambiente seguro, testes finais de desempenho e suporte assistido pós-entrega para garantir estabilidade.</p>
         </div>
       </div>
     </section>
@@ -326,42 +390,87 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <span class="kicker">05 / STACK TÉCNICA</span>
-            <h2>Tecnologias e <em>competências</em></h2>
+            <span class="kicker">05 // STACK &amp; FERRAMENTAS</span>
+            <h2>Ecossistema <em>técnico</em></h2>
           </div>
-          <p>Ferramentas que utilizo no dia a dia para construir, analisar e sustentar soluções.</p>
+          <p>Tecnologias consolidadas que aplico para desenvolver, analisar e sustentar operações.</p>
         </div>
 
         <div class="tech-group">
           <h3 class="tech-group-title">Desenvolvimento Web &amp; Backend</h3>
           <div class="tech-grid" role="list">
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img src="img/html5.png" alt="Logotipo de HTML5" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>HTML5</strong><small>Estrutura semântica</small></span></div>
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img src="img/css3.png" alt="Logotipo de CSS3" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>CSS3</strong><small>Design responsivo</small></span></div>
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img src="img/javascript-tech.png" alt="Logotipo de JavaScript" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>JavaScript</strong><small>Interatividade e lógica</small></span></div>
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img src="img/java.png" alt="Logotipo de Java" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Java</strong><small>Sistemas e regras de negócio</small></span></div>
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img class="logo-spring-local" src="img/springboot.png" alt="Logotipo de Spring Boot" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Spring Boot</strong><small>APIs e aplicações web</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap"><img src="img/html5.png" alt="Logotipo de HTML5" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>HTML5</strong><small>Estrutura semântica</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap"><img src="img/css3.png" alt="Logotipo de CSS3" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>CSS3</strong><small>Design responsivo</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap"><img src="img/javascript-tech.png" alt="Logotipo de JavaScript" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>JavaScript</strong><small>Interatividade e lógica</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap"><img src="img/java.png" alt="Logotipo de Java" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Java</strong><small>Sistemas e regras de negócio</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap logo-light"><img class="logo-spring-local" src="img/springboot.png" alt="Logotipo de Spring Boot" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Spring Boot</strong><small>APIs e aplicações web</small></span></div>
           </div>
         </div>
 
         <div class="tech-group">
           <h3 class="tech-group-title">Dados, BI &amp; Versionamento</h3>
           <div class="tech-grid" role="list">
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img class="logo-mysql-local" src="img/mysql.png" alt="Logotipo de MySQL" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>MySQL &amp; SQL</strong><small>Consultas e diagnóstico</small></span></div>
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img class="logo-powerbi-local" src="img/power-bi-microsoft-logo-vector-png.png" alt="Imagem de Power BI" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Power BI</strong><small>Dashboards e KPIs</small></span></div>
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img class="logo-git-local" src="img/git-tech.png" alt="Logotipo de Git" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Git</strong><small>Controle de versão</small></span></div>
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img class="logo-github-local" src="img/github.png" alt="Logotipo de GitHub" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>GitHub</strong><small>Repositórios e documentação</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap logo-light"><img class="logo-mysql-local" src="img/mysql.png" alt="Logotipo de MySQL" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>MySQL &amp; SQL</strong><small>Consultas e diagnóstico</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap"><img class="logo-powerbi-local" src="img/power-bi-microsoft-logo-vector-png.png" alt="Imagem de Power BI" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Power BI</strong><small>Dashboards e KPIs</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap logo-light"><img class="logo-git-local" src="img/git-tech.png" alt="Logotipo de Git" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Git</strong><small>Controle de versão</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap logo-light"><img class="logo-github-local" src="img/github.png" alt="Logotipo de GitHub" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>GitHub</strong><small>Repositórios e documentação</small></span></div>
           </div>
         </div>
 
         <div class="tech-group">
           <h3 class="tech-group-title">Sustentação, Suporte &amp; Nuvem</h3>
           <div class="tech-grid" role="list">
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img src="img/windows.png" alt="Logotipo de Windows" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Windows</strong><small>Ambiente corporativo</small></span></div>
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img src="img/redes-de-computadores.png" alt="Imagem de Redes" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Redes</strong><small>Conectividade e diagnóstico</small></span></div>
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img class="logo-support" src="img/suporte-tecnico.png" alt="Imagem de Suporte de TI" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Sustentação N1/N2</strong><small>Análise de logs e chamados</small></span></div>
-            <div class="tech-card" role="listitem"><span class="tech-logo-wrap"><img class="logo-aws-local" src="img/logo-amazon-web-services-512.png" alt="Imagem de AWS" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>AWS Cloud</strong><small>Infraestrutura em nuvem</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap"><img src="img/windows.png" alt="Logotipo de Windows" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Windows</strong><small>Ambiente corporativo</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap"><img src="img/redes-de-computadores.png" alt="Imagem de Redes" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Redes</strong><small>Conectividade e diagnóstico</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap logo-light"><img class="logo-support" src="img/suporte-tecnico.png" alt="Imagem de Suporte de TI" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>Sustentação N1/N2</strong><small>Análise de logs e chamados</small></span></div>
+            <div class="tech-card spotlight-card" role="listitem"><span class="tech-logo-wrap logo-light"><img class="logo-aws-local" src="img/logo-amazon-web-services-512.png" alt="Imagem de AWS" loading="lazy" decoding="async" /></span><span class="tech-info"><strong>AWS Cloud</strong><small>Infraestrutura em nuvem</small></span></div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- FAQ COMERCIAL -->
+    <section class="section wrap" data-reveal id="faq">
+      <div class="section-head">
+        <div>
+          <span class="kicker">06 // PERGUNTAS FREQUENTES</span>
+          <h2>Dúvidas antes de <em>começar</em></h2>
+        </div>
+        <p>Respostas diretas sobre prazos, atendimento e formato de trabalho.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item spotlight-card" open>
+          <summary>
+            <span>Como funciona o orçamento e o início de um projeto?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <p>Você me envia pelo WhatsApp ou e-mail o que precisa (ex.: criação de site, dashboard em Power BI ou apoio em sustentação/SQL). Fazemos um alinhamento rápido para entender o escopo e eu envio uma proposta fechada com prazo e etapas definidas.</p>
+        </details>
+
+        <details class="faq-item spotlight-card">
+          <summary>
+            <span>Você atende empresas e clientes fora de São Paulo?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <p>Sim. Projetos de desenvolvimento web, dashboards em Power BI, planilhas e sustentação de sistemas/banco de dados são realizados 100% remotamente para todo o Brasil, com reuniões de alinhamento online.</p>
+        </details>
+
+        <details class="faq-item spotlight-card">
+          <summary>
+            <span>Qual o prazo médio para entrega de um site ou dashboard?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <p>Landing pages e sites comerciais enxutos costumam ser entregues entre 5 e 12 dias úteis após o alinhamento de conteúdo. Dashboards em Power BI e planilhas automatizadas variam de 3 a 10 dias úteis conforme o volume e a organização das fontes de dados.</p>
+        </details>
+
+        <details class="faq-item spotlight-card">
+          <summary>
+            <span>Após a entrega, tenho suporte caso precise de ajustes?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <p>Sim. Todo projeto inclui garantia técnica pós-entrega para ajustes finos e orientações de uso, além da possibilidade de planos pontuais ou recorrentes de manutenção e evolução.</p>
+        </details>
       </div>
     </section>
 
@@ -369,12 +478,12 @@
     <section class="section contact-section" data-reveal id="contato">
       <div class="wrap contact-grid">
         <div>
-          <span class="kicker">06 / PRÓXIMO PASSO</span>
-          <h2>Pronto para tirar seu projeto do papel ou <em>otimizar sua operação?</em></h2>
-          <p>Seja para criar o site da sua empresa, estruturar indicadores em Power BI ou contar com apoio técnico especializado, envie uma mensagem e vamos conversar.</p>
+          <span class="kicker">07 // PRÓXIMO PASSO</span>
+          <h2>Vamos tirar seu projeto do papel ou <em>otimizar sua operação?</em></h2>
+          <p>Envie uma mensagem direta com a sua demanda e receba um retorno rápido com os próximos passos.</p>
           <div class="actions">
             <a class="btn primary" href="https://wa.me/5511959664332?text=Ol%C3%A1%2C%20Fillipe!%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer">
-              Falar no WhatsApp ↗
+              Falar no WhatsApp <span>↗</span>
             </a>
             <a class="btn outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=rfillipe21%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Enviar e-mail para rfillipe21@gmail.com">
               Enviar e-mail
@@ -382,7 +491,7 @@
           </div>
         </div>
 
-        <div class="contact-card">
+        <div class="contact-card spotlight-card">
           <span>CANAIS DIRETOS</span>
           <a href="https://www.linkedin.com/in/filliperibeiro/" target="_blank" rel="noopener noreferrer" aria-label="Abrir perfil no LinkedIn">
             <span class="contact-link-content">
@@ -412,7 +521,7 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <span>© <span id="year"></span> Fillipe Ribeiro • Tecnologia &amp; Soluções Digitais.</span>
+      <span>© <span id="year"></span> Fillipe Ribeiro • Engenharia Web, Sistemas &amp; Dados.</span>
       <a href="#inicio">Voltar ao topo ↑</a>
     </div>
   </footer>

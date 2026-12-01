@@ -25,3 +25,14 @@ if ('IntersectionObserver' in window) {
     document.documentElement.classList.add('js-motion');
   }
 }
+
+// Efeito spotlight seguindo o cursor nos cartões (desktop)
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.spotlight-card').forEach(card => {
+    card.addEventListener('pointermove', e => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+      card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+    });
+  });
+}
