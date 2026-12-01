@@ -88,20 +88,9 @@
       </div>
 
       <div class="hero-visual">
-        <div class="portrait-frame">
-          <div class="frame-topbar" aria-hidden="true">
-            <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
-            <span class="frame-code">filliperibeiro.com.br</span>
-          </div>
+        <div class="portrait-frame portrait-clean">
           <div class="portrait">
             <img src="img/perfil.jpg" alt="Foto de Fillipe Ribeiro" />
-          </div>
-          <div class="float-label">
-            <span>WEB</span>
-            <i>/</i>
-            <span>SQL &amp; N2</span>
-            <i>/</i>
-            <span>POWER BI</span>
           </div>
         </div>
       </div>
@@ -236,8 +225,13 @@
         <div class="projects">
           <!-- Projeto 1: Sustentação de Sistemas -->
           <article class="project spotlight-card" data-category="sistemas">
-            <div class="project-art art-sustentacao project-art-cover" aria-label="Capa do projeto Sustentação de Sistemas e Diagnóstico SQL">
-              <img src="img/sustentacao-logo.jpeg" alt="Ilustração de banco de dados, logs e diagnóstico SQL" loading="lazy" decoding="async" />
+            <div class="project-art art-sustentacao art-sql-visual" aria-label="Capa do projeto Sustentação de Sistemas e Diagnóstico SQL">
+              <div class="sql-terminal" aria-hidden="true">
+                <div class="sql-line"><span class="sql-kw">SELECT</span> id, status, latency_ms</div>
+                <div class="sql-line"><span class="sql-kw">FROM</span> api_integration_logs</div>
+                <div class="sql-line"><span class="sql-kw">WHERE</span> status_code &gt;= <span class="sql-num">500</span>;</div>
+                <div class="sql-status"><i class="ok-dot"></i> RCA &amp; Saneamento Seguro • OK</div>
+              </div>
               <span class="art-caption">Estudos de Caso N2</span>
             </div>
             <div class="project-content">
@@ -290,8 +284,23 @@
 
           <!-- Projeto 4: Análise de Vendas -->
           <article class="project spotlight-card" data-category="dados">
-            <div class="project-art art-bi project-art-cover" aria-label="Capa do projeto Análise de Vendas">
-              <img src="img/vendas-bi-cover.jpg" alt="Dashboard executivo de análise de vendas e indicadores" loading="lazy" decoding="async" />
+            <div class="project-art art-bi art-bi-visual" aria-label="Capa do projeto Análise de Vendas">
+              <div class="bi-mini-board" aria-hidden="true">
+                <div class="bi-kpi-row">
+                  <div class="bi-kpi"><span>FATURAMENTO</span><strong>R$ 1,42M</strong></div>
+                  <div class="bi-kpi"><span>MARGEM</span><strong>+28,4%</strong></div>
+                  <div class="bi-kpi"><span>CRESCIMENTO</span><strong>+19,2%</strong></div>
+                </div>
+                <div class="bi-bars-wrap">
+                  <span style="height: 44%"></span>
+                  <span style="height: 62%"></span>
+                  <span style="height: 55%"></span>
+                  <span style="height: 78%"></span>
+                  <span style="height: 68%"></span>
+                  <span style="height: 92%" class="active"></span>
+                  <span style="height: 100%" class="active"></span>
+                </div>
+              </div>
               <span class="art-caption">Dashboard Power BI</span>
             </div>
             <div class="project-content">
